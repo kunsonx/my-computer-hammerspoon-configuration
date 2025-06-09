@@ -1,15 +1,19 @@
 local key2App = {
-    I = 'com.jetbrains.WebStorm',
+    I = 'com.jetbrains.intellij',
     E = 'org.gnu.Emacs',
     C = 'com.googlecode.iterm2',
-    G = 'com.google.Chrome',
-    W = 'com.tencent.xinWeChat',
-    M = 'com.jetbrains.WebStorm',
-    D = 'com.jetbrains.datagrip',
+    G = 'com.apple.Safari',
+    W = 'com.jetbrains.WebStorm',
+    M = 'com.operasoftware.Opera',
+    F = 'com.google.Chrome',
     O = 'com.jetbrains.goland',
-    P = 'com.jetbrains.PhpStorm',
-    F = 'com.google.Chrome.canary'
---    L = 'com.alibaba.DingTalkMac',
+    N = 'com.microsoft.VSCode',
+    V = 'com.jetbrains.datagrip',
+    A = 'com.google.android.studio',
+    R = 'com.jetbrains.rustrover',
+    P = 'com.jetbrains.pycharm',
+    -- P = 'com.jetbrains.PhpStorm',
+    J = 'com.jetbrains.intellij'
 }
 
 for key, app in pairs(key2App) do
