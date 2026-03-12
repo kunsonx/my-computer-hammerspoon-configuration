@@ -11,9 +11,9 @@ local key2App = {
     V = 'com.jetbrains.datagrip',
     A = 'com.google.android.studio',
     R = 'com.jetbrains.rustrover',
-    P = 'com.jetbrains.pycharm',
+    P = 'com.google.antigravity'
     -- P = 'com.jetbrains.PhpStorm',
-    J = 'com.jetbrains.intellij'
+    -- J = 'com.jetbrains.intellij'
 }
 
 for key, app in pairs(key2App) do
